@@ -1,0 +1,119 @@
+===============================================
+MISSING CHILD ALERT SYSTEM - QUICK START GUIDE
+===============================================
+
+🚀 GET STARTED IN 3 STEPS:
+
+1️⃣  INSTALL DEPENDENCIES
+   Open terminal in project folder and run:
+   
+   pnpm install
+   
+   (or use: npm install)
+
+2️⃣  START THE SERVER
+   Run this command:
+   
+   pnpm run dev
+   
+   (or use: npm run dev)
+
+3️⃣  OPEN IN BROWSER
+   Navigate to:
+   
+   http://localhost:5173
+
+===============================================
+
+📋 MAIN FEATURES:
+
+✅ Report Missing Children
+   - Fill detailed form with child info
+   - Capture GPS location automatically
+   - Upload photos (via URL)
+   - Get unique case number
+
+✅ View Active Alerts
+   - Search by name or location
+   - Filter by status (Active/Found/Resolved)
+   - View full case details
+   - Contact parent/guardian
+
+✅ Interactive Map
+   - See all cases on map
+   - Red markers show last known locations
+   - Click markers for details
+   - Zoom and explore areas
+
+✅ Authority Dashboard
+   - Click "Authority" in top-right
+   - Manage all cases
+   - Update priority levels
+   - Change case status
+   - Add investigation notes
+   - View comprehensive statistics
+
+===============================================
+
+💾 DATA STORAGE:
+
+- All data saved in browser localStorage
+- Persists between sessions
+- Works offline after first load
+- 2 sample cases included for demo
+
+===============================================
+
+🌐 ACCESS FROM OTHER DEVICES:
+
+After running 'pnpm run dev', you'll see:
+
+  Local:   http://localhost:5173/
+  Network: http://192.168.1.XXX:5173/
+
+Use the Network URL to access from other devices
+on the same WiFi network (phones, tablets, etc.)
+
+===============================================
+
+⚠️  IMPORTANT REMINDERS:
+
+- This is a DEMONSTRATION application
+- NOT for real missing children cases
+- ALWAYS call 911 for emergencies
+- Contact local law enforcement
+- Do not use for PII in production
+
+===============================================
+
+📞 IN CASE OF REAL EMERGENCY:
+
+🚨 CALL 911 IMMEDIATELY
+☎️  Contact local police department
+🏛️  File official police report
+📱  Alert community on official channels
+
+This system is supplementary ONLY.
+
+===============================================
+
+🛠️  TROUBLESHOOTING:
+
+Problem: Port already in use
+Solution: pnpm run dev --port 3000
+
+Problem: Map not loading
+Solution: Check internet connection
+
+Problem: GPS not working
+Solution: Allow location permissions
+
+Problem: Data not saving
+Solution: Enable localStorage in browser
+
+===============================================
+
+For detailed instructions, see:
+SETUP_INSTRUCTIONS.md
+
+===============================================
